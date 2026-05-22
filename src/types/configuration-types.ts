@@ -92,6 +92,7 @@ const botConfigSchema = strictObject(
       evmNetworkId: T.Number({ default: 1 }),
       basePriceMultiplier: T.Number({ default: 1 }),
       issueCreatorMultiplier: T.Number({ default: 1 }),
+      faucetUrl: T.String({ format: "uri", default: "https://ubq-faucet.workers.dev/" }),
     }),
     disabledCommands: T.Array(T.String(), { default: allCommands }),
     incentives: strictObject({
